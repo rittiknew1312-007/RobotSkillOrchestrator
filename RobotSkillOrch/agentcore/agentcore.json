@@ -1,0 +1,90 @@
+{
+  "$schema": "https://schema.agentcore.aws.dev/v1/agentcore.json",
+  "name": "RobotSkillOrch",
+  "version": 684261,
+  "managedBy": "CDK",
+  "tags": {
+    "agentcore:created-by": "agentcore-cli",
+    "agentcore:project-name": "RobotSkillOrch"
+  },
+  "runtimes": [
+    {
+      "name": "robot_orchestrator_workflow",
+      "build": "CodeZip",
+      "entrypoint": "neuraflow/agentcore/workflow_app.py",
+      "codeLocation": "deploy_src/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP",
+      "authorizerType": "AWS_IAM",
+      "enableOtel": false
+    },
+    {
+      "name": "robot_navigate_mcp",
+      "build": "CodeZip",
+      "entrypoint": "neuraflow/agentcore/navigate_mcp_server.py",
+      "codeLocation": "deploy_src/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "instrumentation": {
+        "enableOtel": false
+      },
+      "protocol": "MCP",
+      "authorizerType": "AWS_IAM",
+      "enableOtel": false
+    },
+    {
+      "name": "robot_pick_mcp",
+      "build": "CodeZip",
+      "entrypoint": "neuraflow/agentcore/pick_mcp_server.py",
+      "codeLocation": "deploy_src/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "instrumentation": {
+        "enableOtel": false
+      },
+      "protocol": "MCP",
+      "authorizerType": "AWS_IAM",
+      "enableOtel": false
+    },
+    {
+      "name": "robot_place_mcp",
+      "build": "CodeZip",
+      "entrypoint": "neuraflow/agentcore/place_mcp_server.py",
+      "codeLocation": "deploy_src/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "instrumentation": {
+        "enableOtel": false
+      },
+      "protocol": "MCP",
+      "authorizerType": "AWS_IAM",
+      "enableOtel": false
+    }
+  ],
+  "memories": [],
+  "credentials": [
+    {
+      "authorizerType": "ApiKeyCredentialProvider",
+      "name": "RobotSkillOrchGemini"
+    }
+  ],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [
+    {
+      "name": "robot-orchestrator-gateway",
+      "description": "Gateway for RobotSkillOrchestrator low-risk MCP skills",
+      "targets": [],
+      "authorizerType": "AWS_IAM",
+      "enableSemanticSearch": true,
+      "exceptionLevel": "DEBUG"
+    }
+  ],
+  "policyEngines": [],
+  "configBundles": [],
+  "abTests": [],
+  "httpGateways": [],
+  "harnesses": [],
+  "datasets": []
+}

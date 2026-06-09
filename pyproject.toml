@@ -1,0 +1,71 @@
+[tool.poetry]
+name = "neuraflow"
+version = "0.1.0"
+description = "Multi-agent robot orchestration system"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "neuraflow"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+# Backend framework
+fastapi = "^0.104.0"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+sqlalchemy = "^2.0.0"
+psycopg2-binary = "^2.9.9"
+pgvector = "^0.2.1"
+python-dotenv = "^1.0.0"
+
+# AI/ML - Latest versions with cutting-edge features
+langchain-core = "^0.2.38"
+langchain = "^0.2.16"
+langgraph = "^0.2.28"
+groq = "^0.9.0"
+google-generativeai = "^0.8.0"
+tiktoken = "^0.5.0"  # Accurate token counting for LLMs
+
+# MCP (Model Context Protocol) for tool calling
+mcp = "^1.0.0"  # MCP SDK for tool/skill execution
+
+# Data & validation
+pydantic = "^2.0.0"
+pydantic-settings = "^2.0.0"
+
+# Testing
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+pytest-cov = "^4.1.0"
+
+# Code quality
+ruff = "^0.1.0"
+black = "^23.11.0"
+mypy = "^1.7.0"
+
+# Observability
+sentry-sdk = "^1.38.0"
+langfuse = "^2.0.0"
+
+# Utilities
+python-dateutil = "^2.8.2"
+pytz = "^2023.3"
+
+[tool.poetry.dev-dependencies]
+# Development tools can go here
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true

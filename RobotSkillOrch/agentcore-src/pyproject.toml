@@ -1,0 +1,28 @@
+[project]
+name = "robot-skill-orchestrator-agentcore"
+version = "0.1.0"
+description = "AgentCore deployment package for RobotSkillOrchestrator"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "bedrock-agentcore>=1.0.0",
+  "fastmcp>=2.0.0",
+  "langgraph>=0.2.28,<0.3.0",
+  "sqlalchemy>=2.0.0,<3.0.0",
+  "psycopg2-binary>=2.9.9,<3.0.0",
+  "pgvector>=0.2.1,<0.4.0",
+  "pydantic>=2.0.0,<3.0.0",
+  "python-dotenv>=1.0.0,<2.0.0",
+  "groq>=0.9.0",
+  "google-generativeai>=0.8.0,<0.9.0",
+  "pillow>=10.0.0",
+  "boto3>=1.34.0",
+  "opentelemetry-distro>=0.53b0",
+  "opentelemetry-exporter-otlp>=1.32.0",
+  "opentelemetry-instrumentation>=0.53b0",
+  "opentelemetry-instrumentation-fastapi>=0.53b0",
+  "opentelemetry-instrumentation-requests>=0.53b0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

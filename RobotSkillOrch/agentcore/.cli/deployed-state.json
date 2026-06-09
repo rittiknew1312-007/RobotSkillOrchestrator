@@ -1,0 +1,47 @@
+{
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "robot_place_mcp": {
+            "runtimeId": "RobotSkillOrch_robot_place_mcp-0g5f7r9wKg",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:runtime/RobotSkillOrch_robot_place_mcp-0g5f7r9wKg",
+            "roleArn": "arn:aws:iam::179265444415:role/AgentCore-RobotSkillOrch--ApplicationAgentRobotPlac-TYkWoDNSZlug"
+          },
+          "robot_pick_mcp": {
+            "runtimeId": "RobotSkillOrch_robot_pick_mcp-TC3Cuk40k0",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:runtime/RobotSkillOrch_robot_pick_mcp-TC3Cuk40k0",
+            "roleArn": "arn:aws:iam::179265444415:role/AgentCore-RobotSkillOrch--ApplicationAgentRobotPick-BVsTeLqKRqVA"
+          },
+          "robot_orchestrator_workflow": {
+            "runtimeId": "RobotSkillOrch_robot_orchestrator_workflow-RHCx9IDgay",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:runtime/RobotSkillOrch_robot_orchestrator_workflow-RHCx9IDgay",
+            "roleArn": "arn:aws:iam::179265444415:role/AgentCore-RobotSkillOrch--ApplicationAgentRobotOrch-FIMiABqUtuDJ"
+          },
+          "robot_navigate_mcp": {
+            "runtimeId": "RobotSkillOrch_robot_navigate_mcp-dyFIs6CGXe",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:runtime/RobotSkillOrch_robot_navigate_mcp-dyFIs6CGXe",
+            "roleArn": "arn:aws:iam::179265444415:role/AgentCore-RobotSkillOrch--ApplicationAgentRobotNavi-IIkzX7JlQCLL"
+          }
+        },
+        "mcp": {
+          "gateways": {
+            "robot-orchestrator-gateway": {
+              "gatewayId": "robotskillorch-robot-orchestrator-gateway-gjl6dird0s",
+              "gatewayArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:gateway/robotskillorch-robot-orchestrator-gateway-gjl6dird0s",
+              "gatewayUrl": "https://robotskillorch-robot-orchestrator-gateway-gjl6dird0s.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp"
+            }
+          }
+        },
+        "credentials": {
+          "RobotSkillOrchGemini": {
+            "credentialProviderArn": "arn:aws:bedrock-agentcore:us-east-1:179265444415:token-vault/default/apikeycredentialprovider/RobotSkillOrchGemini"
+          }
+        },
+        "stackName": "AgentCore-RobotSkillOrch-default",
+        "identityKmsKeyArn": "arn:aws:kms:us-east-1:179265444415:key/7bcfe3c1-6c18-4249-b76a-98e692b98330",
+        "deployHash": "6278d4ecf436aa9b"
+      }
+    }
+  }
+}
